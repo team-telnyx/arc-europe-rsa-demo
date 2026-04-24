@@ -1,0 +1,9 @@
+[edge_compute]
+func_name = "arc-europe-rsa"
+
+# Secrets are injected as environment variables at runtime
+# Set them with: telnyx-edge secrets add <name> <value>
+# Example:
+#   telnyx-edge secrets add TELNYX_API_KEY KEYxxxxx
+#   telnyx-edge secrets add ASSISTANT_ID_EN clawd-xxxx
+#   telnyx-edge secrets add ASSISTANT_PHONE_EN +1XXXXXXXXXX

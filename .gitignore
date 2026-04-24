@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
+dist/
+.venv/
+venv/
+cases.db
+*.db
+dashboard_new.html
+app.py
